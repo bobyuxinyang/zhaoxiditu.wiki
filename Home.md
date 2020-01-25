@@ -1,3 +1,5 @@
+# 朝夕地图_wiki
+
 Welcome to the zhaoximap wiki!
 
 欢迎来到朝夕地图_wiki
