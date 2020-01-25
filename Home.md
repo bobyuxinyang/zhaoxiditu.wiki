@@ -10,6 +10,10 @@ Welcome to the zhaoximap wiki!
 
 ----
 
+* 《新型冠状病毒感染防护》全国首发
+
+https://mp.weixin.qq.com/s/zUVJ_Cr8Az0MJNuY40YeFg
+
 * [微信小程序] 国务院征集新冠肺炎疫情防控线索
 
 https://mp.weixin.qq.com/s/OvlIF5Rloz3iUrE0Y_2_Uw
