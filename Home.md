@@ -37,3 +37,9 @@ https://www.bilibili.com/video/av84966238
 * 国务院征集新冠肺炎瞒报线索
 
 <img src="https://tvax3.sinaimg.cn/large/646dd483gy1gb8xl8yyqtj20qo15q77k.jpg" alt="manbaoxiansuo" width="480">
+
+## 20200123
+
+* 专家组副组长感染新冠肺炎竟在家里治愈了，他是这么做到的
+
+https://mp.weixin.qq.com/s/-6kVsxB7FWuYqIUjxBb8Cw
