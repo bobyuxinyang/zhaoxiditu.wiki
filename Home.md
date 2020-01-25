@@ -12,6 +12,8 @@ Welcome to the zhaoximap wiki!
 
 * [微信小程序] 国务院征集新冠肺炎疫情防控线索
 
+https://mp.weixin.qq.com/s/OvlIF5Rloz3iUrE0Y_2_Uw
+
 <img src="http://tvax2.sinaimg.cn/large/646dd483gy1gb92nyo1foj20u00u0tc4.jpg" alt="IMG_8987" width="240" data-width="1080" data-height="1080">
 
 * [实时更新：新型肺炎疫情最新动态（腾讯）](https://news.qq.com/zt2020/page/feiyan.htm)
