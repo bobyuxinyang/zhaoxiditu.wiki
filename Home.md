@@ -9,6 +9,9 @@ Welcome to the zhaoximap wiki!
 ## 20200125
 
 ----
+* 党中央部署新型冠状病毒肺炎疫情防控工作
+
+https://mp.weixin.qq.com/s/f1yVapMP12zDXwAs8x6PIA
 
 * 《新型冠状病毒感染防护》全国首发
 
