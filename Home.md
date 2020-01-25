@@ -8,3 +8,6 @@ Welcome to the zhaoximap wiki!
 
 ----
 
+20200125_国务院征集新冠肺炎瞒报线索
+
+![20200125_国务院征集新冠肺炎瞒报线索](https://github.com/bobyuxinyang/zhaoxiditu/blob/master/docs/manbaoxiansuo.jpg?raw=true)
