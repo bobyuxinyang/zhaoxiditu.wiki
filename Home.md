@@ -10,9 +10,9 @@ Welcome to the zhaoximap wiki!
 
 ----
 
-* 实时更新：新型肺炎疫情最新动态（腾讯）
+* [实时更新：新型肺炎疫情最新动态（腾讯）](https://news.qq.com/zt2020/page/feiyan.htm)
 
-https://vp.fact.qq.com/home
+* [新型冠状病毒肺炎实时辟谣](https://vp.fact.qq.com/home)
 
 * 武汉协和医院最新疫情防治解决方案
 
