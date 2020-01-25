@@ -10,6 +10,12 @@ Welcome to the zhaoximap wiki!
 
 ----
 
+* 武汉协和医院最新疫情防治解决方案
+
+https://www.toutiao.com/a1656596794379272
+
+<img src="https://p6-tt.byteimg.com/img/tos-cn-i-0022/30b2410518df4782b7b40737c47a00e1~c1_900x6693.jpeg" width="480">
+
 * [视频]武汉up实拍，冠状病毒肺炎下，超市、商圈、公司现在是什么情况？
 
 https://www.bilibili.com/video/av84495207
