@@ -16,4 +16,4 @@ https://www.bilibili.com/video/av84966238
 
 20200125_国务院征集新冠肺炎瞒报线索
 
-![manbaoxiansuo](https://tvax4.sinaimg.cn/large/646dd483gy1gb8xl8yyqtj20qo15q77k.jpg)
+<img src="https://tvax3.sinaimg.cn/large/646dd483gy1gb8xl8yyqtj20qo15q77k.jpg" alt="manbaoxiansuo" width="480">
