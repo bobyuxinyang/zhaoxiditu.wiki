@@ -9,6 +9,10 @@ Welcome to the zhaoximap wiki!
 ## 20200126
 
 ----
+* 武汉协和医院医生心声：停止恐慌！！！
+
+https://mp.weixin.qq.com/s/HbYIeoAHRc4VUjK4y0bikw
+
 * 武汉85家酒店支援医护人员：已消毒，大家免费休息
 
 http://t.cn/A6PqzvGU
