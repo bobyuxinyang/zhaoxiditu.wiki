@@ -6,6 +6,12 @@ Welcome to the zhaoximap wiki!
 
 这里搜集一些关于武汉肺炎疫情的链接和信息，为在疫区生活的朋友们做些贡献。
 
+## 20200127
+
+* 新型冠状病毒感染的肺炎防控中常用医用防护用品使用范围指引（试行） 的通知
+
+https://mp.weixin.qq.com/s/gACp-vADCII0cmHXDqNqBA
+
 ## 20200126
 
 ----
